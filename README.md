@@ -2,7 +2,7 @@
 
 - 👋 Hi, I’m @lorenzboss
 - ✍️ I’m interested in web development
-- 🌱 I’m currently learning React & Next.js
+- 🌱 I’m currently learning TanStack Start
 - 📫 How to reach me: [lorenzboss7@gmail.com](mailto:lorenzboss7@gmail.com)
 - 👨‍💻 Check out my portfolio: [www.lorenzboss.com](https://www.lorenzboss.com)
 
